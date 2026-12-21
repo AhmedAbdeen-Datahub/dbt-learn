@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: saleslt
+    schema: SalesLT
+    tables:
+      - name: Customer
+      - name: SalesOrderHeader
